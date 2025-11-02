@@ -1,0 +1,19 @@
+h1 {
+    background-color: red;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    background-color: red;
+    font-size: 20px;
+}
+
+span {
+    text-align: center;
+}
+
+img {
+    margin-left: 40%;
+    width: 400px;
+}
